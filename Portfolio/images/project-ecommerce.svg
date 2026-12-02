@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <title>E-commerce storefront</title>
+  <rect width="800" height="450" fill="#eaf3ef"/>
+  <rect x="42" y="34" width="716" height="382" rx="26" fill="#fff" />
+  <path d="M68 34h664a26 26 0 0 1 26 26v52H42V60a26 26 0 0 1 26-26Z" fill="#153d35"/>
+  <circle cx="82" cy="76" r="15" fill="#f2a65a"/>
+  <path d="M76 72h12l-1 13H77l-1-13Zm2-1a4 4 0 0 1 8 0" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="109" y="83" fill="#fff" font-family="Arial,sans-serif" font-size="21" font-weight="700">NORTH &amp; CO.</text>
+  <rect x="557" y="61" width="142" height="30" rx="15" fill="#28584e"/>
+  <text x="580" y="81" fill="#dcebe6" font-family="Arial,sans-serif" font-size="13">Search products</text>
+  <rect x="70" y="137" width="204" height="244" rx="16" fill="#f6eee4"/>
+  <rect x="86" y="154" width="172" height="142" rx="12" fill="#d9e8df"/>
+  <path d="M136 183h72l17 96h-106l17-96Z" fill="#f3a75d"/>
+  <path d="M151 184a21 21 0 0 1 42 0" fill="none" stroke="#b86935" stroke-width="7" stroke-linecap="round"/>
+  <text x="89" y="324" fill="#203d35" font-family="Arial,sans-serif" font-size="15" font-weight="700">Everyday tote</text>
+  <text x="89" y="350" fill="#557067" font-family="Arial,sans-serif" font-size="13">$28.00</text>
+  <rect x="89" y="359" width="116" height="8" rx="4" fill="#e4ddd2"/>
+  <rect x="294" y="137" width="204" height="244" rx="16" fill="#f6eee4"/>
+  <rect x="310" y="154" width="172" height="142" rx="12" fill="#f5dfc8"/>
+  <path d="M354 190h84l-8 88h-68l-8-88Z" fill="#6a8c7e"/>
+  <path d="M370 190a26 26 0 0 1 52 0" fill="none" stroke="#41675a" stroke-width="7" stroke-linecap="round"/>
+  <text x="313" y="324" fill="#203d35" font-family="Arial,sans-serif" font-size="15" font-weight="700">Canvas backpack</text>
+  <text x="313" y="350" fill="#557067" font-family="Arial,sans-serif" font-size="13">$54.00</text>
+  <rect x="313" y="359" width="116" height="8" rx="4" fill="#e4ddd2"/>
+  <rect x="518" y="137" width="204" height="244" rx="16" fill="#f6eee4"/>
+  <rect x="534" y="154" width="172" height="142" rx="12" fill="#e2e8ee"/>
+  <path d="M581 205h78v63h-78z" fill="#e5a078"/>
+  <path d="m575 205 6-16h78l6 16" fill="#c97253"/>
+  <path d="M593 189a27 27 0 0 1 54 0" fill="none" stroke="#c97253" stroke-width="6" stroke-linecap="round"/>
+  <text x="537" y="324" fill="#203d35" font-family="Arial,sans-serif" font-size="15" font-weight="700">Weekend cap</text>
+  <text x="537" y="350" fill="#557067" font-family="Arial,sans-serif" font-size="13">$22.00</text>
+  <rect x="537" y="359" width="116" height="8" rx="4" fill="#e4ddd2"/>
+</svg>

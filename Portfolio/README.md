@@ -22,7 +22,6 @@ A modern, responsive portfolio website for developers to showcase their skills, 
 - CSS3 (Flexbox, Grid)
 - JavaScript (ES6+)
 - Font Awesome Icons
-- Google Fonts
 
 ## Installation
 
@@ -37,7 +36,7 @@ A modern, responsive portfolio website for developers to showcase their skills, 
 
 To personalize this portfolio:
 
-1. Replace `images/developer.jpg` with your own portrait
+1. Update the image paths in `index.html` to use your own portrait and education photos
 2. Update the personal information in the HTML file:
    - Name, email, location
    - Work experience details
@@ -47,20 +46,31 @@ To personalize this portfolio:
 3. Update the CV file path in the download button link
 4. Add your social media links
 
+## Contact form setup
+
+The contact form submits to the Formspree endpoint configured in `index.html`.
+
+Confirm that the endpoint belongs to you and is configured to deliver to the intended inbox before deployment. To use a different form, replace the form's `action` URL with your own Formspree endpoint. Test it with a non-sensitive message after deployment.
+
+If the endpoint is not configured, the form will report that the message could not be sent and provide the contact email as an alternative.
+
 ## Project Structure
 
 ```
 portfolio/
 ├── index.html
+├── docs/
+│   └── CHRISPINE OCHIENG'S CV.pdf
 ├── styles/
 │   └── style.css
 ├── scripts/
 │   └── script.js
 ├── images/
-│   ├── developer.jpg
-│   └── project-images/
-├── Docs/
-│   └── resume.pdf
+│   ├── DSC_3372 (2).JPG
+│   ├── Grad 2.jpeg
+│   ├── Grad.jpeg
+│   ├── Highschool.jpg
+│   └── project-*.svg
 └── README.md
 ```
 
@@ -71,7 +81,6 @@ This project is open source and available under the [MIT License](LICENSE).
 ## Credits
 
 - Design inspired by modern web portfolios
-- Images from Pexels (free stock photos)
 - Icons from Font Awesome
 
 ## Contact

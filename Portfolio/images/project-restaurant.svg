@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <title>Restaurant website and digital menu</title>
+  <rect width="800" height="450" fill="#f8eadd"/>
+  <rect x="42" y="34" width="716" height="382" rx="26" fill="#fffaf4"/>
+  <path d="M68 34h664a26 26 0 0 1 26 26v50H42V60a26 26 0 0 1 26-26Z" fill="#713b2b"/>
+  <circle cx="83" cy="74" r="17" fill="#f2b56b"/>
+  <path d="M75 76c5-13 11-13 16 0M78 80h10" fill="none" stroke="#713b2b" stroke-width="3" stroke-linecap="round"/>
+  <text x="111" y="81" fill="#fff8ef" font-family="Arial,sans-serif" font-size="20" font-weight="700">SAVANNA TABLE</text>
+  <text x="477" y="79" fill="#f7e5d6" font-family="Arial,sans-serif" font-size="13">MENU</text>
+  <text x="543" y="79" fill="#f7e5d6" font-family="Arial,sans-serif" font-size="13">OUR STORY</text>
+  <rect x="647" y="58" width="75" height="31" rx="15" fill="#f2b56b"/>
+  <text x="665" y="78" fill="#713b2b" font-family="Arial,sans-serif" font-size="12" font-weight="700">ORDER</text>
+  <text x="79" y="158" fill="#b46a42" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2">FRESH. LOCAL. DELICIOUS.</text>
+  <text x="79" y="205" fill="#4a2d24" font-family="Georgia,serif" font-size="35" font-weight="700">A table for</text>
+  <text x="79" y="248" fill="#4a2d24" font-family="Georgia,serif" font-size="35" font-weight="700">every occasion.</text>
+  <text x="81" y="284" fill="#81695e" font-family="Arial,sans-serif" font-size="15">Explore our seasonal menu and</text>
+  <text x="81" y="307" fill="#81695e" font-family="Arial,sans-serif" font-size="15">discover your next favorite dish.</text>
+  <rect x="80" y="333" width="135" height="38" rx="19" fill="#bd6841"/>
+  <text x="103" y="358" fill="#fff" font-family="Arial,sans-serif" font-size="13" font-weight="700">VIEW THE MENU</text>
+  <circle cx="548" cy="253" r="131" fill="#f1d8be"/>
+  <circle cx="548" cy="253" r="103" fill="#fff8ef"/>
+  <circle cx="548" cy="253" r="78" fill="#6c8c4d"/>
+  <path d="M504 251c5-35 42-49 72-31 31 18 37 53 10 75-27 21-70 11-80-17-4-10-5-18-2-27Z" fill="#e29a50"/>
+  <path d="M514 251c21-15 44-18 65-10m-48 38c16 4 31 1 43-9" fill="none" stroke="#f6df93" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="532" cy="233" r="5" fill="#a94635"/>
+  <circle cx="566" cy="270" r="6" fill="#a94635"/>
+  <circle cx="579" cy="239" r="4" fill="#a94635"/>
+  <path d="M681 157v192m-13-192v47m13-47v47m13-47v47m-25-47v47m-1 0h26v27h-26zm13 27v118" fill="none" stroke="#8e7769" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

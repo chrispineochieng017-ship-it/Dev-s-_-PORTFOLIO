@@ -4,8 +4,10 @@ document.addEventListener('DOMContentLoaded', function() {
     const navLinks = document.querySelector('.nav-links');
     
     hamburger.addEventListener('click', function() {
-        this.classList.toggle('active');
-        navLinks.classList.toggle('active');
+        const isExpanded = this.getAttribute('aria-expanded') === 'true';
+        this.setAttribute('aria-expanded', String(!isExpanded));
+        this.classList.toggle('active', !isExpanded);
+        navLinks.classList.toggle('active', !isExpanded);
     });
     
     // Close mobile menu when clicking a link
@@ -13,7 +15,17 @@ document.addEventListener('DOMContentLoaded', function() {
         link.addEventListener('click', () => {
             hamburger.classList.remove('active');
             navLinks.classList.remove('active');
+            hamburger.setAttribute('aria-expanded', 'false');
         });
+    });
+
+    document.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && navLinks.classList.contains('active')) {
+            hamburger.classList.remove('active');
+            navLinks.classList.remove('active');
+            hamburger.setAttribute('aria-expanded', 'false');
+            hamburger.focus();
+        }
     });
     
     // Theme Toggle
@@ -34,6 +46,8 @@ document.addEventListener('DOMContentLoaded', function() {
     
     function setTheme(theme) {
         document.documentElement.setAttribute('data-theme', theme);
+        themeToggle.setAttribute('aria-pressed', String(theme === 'dark'));
+        themeToggle.setAttribute('aria-label', theme === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
         if (theme === 'dark') {
             themeIcon.classList.replace('fa-moon', 'fa-sun');
         } else {
@@ -63,40 +77,64 @@ document.addEventListener('DOMContentLoaded', function() {
             
             const filter = button.getAttribute('data-filter');
             
+            filterButtons.forEach(btn => {
+                btn.setAttribute('aria-pressed', String(btn === button));
+            });
+
             projectCards.forEach(card => {
-                if (filter === 'all' || card.getAttribute('data-category') === filter) {
-                    card.style.display = 'block';
-                } else {
-                    card.style.display = 'none';
-                }
+                card.hidden = filter !== 'all' && card.getAttribute('data-category') !== filter;
             });
         });
     });
     
-    // Form validation (add to script.js)
-const contactForm = document.getElementById('contact-form');
-if (contactForm) {
-    contactForm.addEventListener('submit', function(e) {
-        e.preventDefault();
-        
-        // Basic validation
-        const name = document.getElementById('name').value.trim();
-        const email = document.getElementById('email').value.trim();
-        const message = document.getElementById('message').value.trim();
-        
-        if (!name || !email || !message) {
-            alert('Please fill in all required fields');
-            return;
-        }
-        
-        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-            alert('Please enter a valid email address');
-            return;
-        }
-        
-        // Form submission logic would go here
-        console.log('Form submitted', { name, email, message });
-        alert('Message sent successfully!');
-        this.reset();
-    });
-}})
+    const contactForm = document.getElementById('contact-form');
+    if (contactForm) {
+        const contactStatus = document.getElementById('contact-status');
+        const submitButton = contactForm.querySelector('button[type="submit"]');
+
+        contactForm.addEventListener('submit', async function(event) {
+            event.preventDefault();
+
+            if (!contactForm.reportValidity()) {
+                return;
+            }
+
+            if (contactForm.action.endsWith('/YOUR_FORM_ID')) {
+                contactStatus.dataset.state = 'error';
+                contactStatus.textContent = 'This form is not connected yet. Please email chrispineochieng017@gmail.com directly.';
+                return;
+            }
+
+            submitButton.disabled = true;
+            contactStatus.dataset.state = 'pending';
+            contactStatus.textContent = 'Sending your message...';
+
+            try {
+                const response = await fetch(contactForm.action, {
+                    method: 'POST',
+                    body: new FormData(contactForm),
+                    headers: {
+                        Accept: 'application/json'
+                    }
+                });
+
+                if (!response.ok) {
+                    contactStatus.dataset.state = 'error';
+                    contactStatus.textContent = 'Your message could not be sent. Please try again or email chrispineochieng017@gmail.com directly.';
+                    console.error('Formspree rejected the contact form submission:', response.status);
+                    return;
+                }
+
+                contactStatus.dataset.state = 'success';
+                contactStatus.textContent = 'Thanks for your message. It has been sent.';
+                contactForm.reset();
+            } catch (error) {
+                contactStatus.dataset.state = 'error';
+                contactStatus.textContent = 'Unable to send your message right now. Please try again or email chrispineochieng017@gmail.com directly.';
+                console.error('Contact form submission failed:', error);
+            } finally {
+                submitButton.disabled = false;
+            }
+        });
+    }
+});
